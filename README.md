@@ -2,6 +2,8 @@
 
 Mod para o Claude Code que troca o mascote laranja do cabeçalho de boas-vindas do terminal por uma caveira em pixel-art bege, no mesmo tamanho do original (9 colunas × 3 linhas). Versão, modelo, plano e pasta continuam ao lado, como antes. Funciona só no terminal.
 
+O desenho foi inspirado nas caveiras dos esqueletos de Minecraft. Projeto de fã, sem vínculo com a Mojang ou a Microsoft.
+
 ## Instalação
 
 No prompt de uma sessão do Claude Code no terminal:
