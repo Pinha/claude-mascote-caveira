@@ -1,0 +1,5 @@
+{
+  "name": "claude-mascote-caveira",
+  "owner": { "name": "Pinha" },
+  "plugins": [{ "name": "mascote-caveira", "source": "./" }]
+}
